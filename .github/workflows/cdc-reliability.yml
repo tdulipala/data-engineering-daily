@@ -1,0 +1,36 @@
+name: CDC reliability lab
+
+on:
+  push:
+    paths:
+      - '003-cdc-reliability-lab/**'
+      - '.github/workflows/cdc-reliability.yml'
+  pull_request:
+    paths:
+      - '003-cdc-reliability-lab/**'
+      - '.github/workflows/cdc-reliability.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.12', '3.13']
+    defaults:
+      run:
+        working-directory: 003-cdc-reliability-lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Check invariants
+        run: python -m unittest discover -s tests -v
+      - name: Run persistent demo and replay
+        run: |
+          python -m cdc_lab demo --db work/ci.sqlite
+          python -m cdc_lab demo --db work/ci.sqlite
