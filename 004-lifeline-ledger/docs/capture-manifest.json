@@ -1,0 +1,864 @@
+{
+  "captured_at": "2026-12-01T04:25:15.556138Z",
+  "scope": {
+    "state": "CA",
+    "county": "SAN DIEGO"
+  },
+  "bundle_sha256": "f82fa3b7f33cf18961f05220d0150cec72fe5fca6fee893b4182a5924917ebf2",
+  "requests": [
+    {
+      "url": "https://api.weather.gov/alerts/active?area=CA",
+      "retrieved_at": "2026-12-01T04:25:11.202697Z",
+      "sha256": "361b134db9b608752a36159d452656b62c427fe3757ef03e6e68da9b5df9879a",
+      "file": "361b134db9b608752a36159d452656b62c427fe3757ef03e6e68da9b5df9879a.json",
+      "bytes": 134006
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ002",
+      "retrieved_at": "2026-12-01T04:25:11.413481Z",
+      "sha256": "597e9bdc82efbd72d85830aeed6bd2ea6da3609ff134c19d525ba94097c21643",
+      "file": "597e9bdc82efbd72d85830aeed6bd2ea6da3609ff134c19d525ba94097c21643.json",
+      "bytes": 19169
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ530",
+      "retrieved_at": "2026-12-01T04:25:11.455067Z",
+      "sha256": "9bd15dbae1ca7d37b87a0174623fc773907b6596bd5918fadb4ddba796ebd56a",
+      "file": "9bd15dbae1ca7d37b87a0174623fc773907b6596bd5918fadb4ddba796ebd56a.json",
+      "bytes": 69266
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ531",
+      "retrieved_at": "2026-12-01T04:25:11.412587Z",
+      "sha256": "c2d689971fab99ec3e853aa8d888c312f9ad821160220d750c4e54264654690d",
+      "file": "c2d689971fab99ec3e853aa8d888c312f9ad821160220d750c4e54264654690d.json",
+      "bytes": 8489
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ532",
+      "retrieved_at": "2026-12-01T04:25:11.493105Z",
+      "sha256": "32215c1b89a166b583a542f14ff5600e5dcac10acd1e7e1d2e356c9aaa52ff1f",
+      "file": "32215c1b89a166b583a542f14ff5600e5dcac10acd1e7e1d2e356c9aaa52ff1f.json",
+      "bytes": 39359
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ533",
+      "retrieved_at": "2026-12-01T04:25:11.512580Z",
+      "sha256": "719ba80753e7200ca287c139069051adcd788c3f455fa115ffa2cab9cce5d95d",
+      "file": "719ba80753e7200ca287c139069051adcd788c3f455fa115ffa2cab9cce5d95d.json",
+      "bytes": 29896
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ535",
+      "retrieved_at": "2026-12-01T04:25:11.573884Z",
+      "sha256": "48741e3885b9da450c89f06b6ce02c47343e9c468e48ade3cf60abafd74a06b0",
+      "file": "48741e3885b9da450c89f06b6ce02c47343e9c468e48ade3cf60abafd74a06b0.json",
+      "bytes": 6337
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ536",
+      "retrieved_at": "2026-12-01T04:25:11.588409Z",
+      "sha256": "6be6ab3d4142bfffc3c92a2003577c9c8ab0929a6743fa8b09ee314fcd77ca4f",
+      "file": "6be6ab3d4142bfffc3c92a2003577c9c8ab0929a6743fa8b09ee314fcd77ca4f.json",
+      "bytes": 6299
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ570",
+      "retrieved_at": "2026-12-01T04:25:11.603819Z",
+      "sha256": "eadf37db3428bb5dd3a067539eaa97411917d61c5c774f82e69b9b5a2d783838",
+      "file": "eadf37db3428bb5dd3a067539eaa97411917d61c5c774f82e69b9b5a2d783838.json",
+      "bytes": 26693
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ571",
+      "retrieved_at": "2026-12-01T04:25:11.680136Z",
+      "sha256": "69ec1d8b2fc454839cf3203ae290a1d121326a0f0543359ee38302db4b17a262",
+      "file": "69ec1d8b2fc454839cf3203ae290a1d121326a0f0543359ee38302db4b17a262.json",
+      "bytes": 27095
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ575",
+      "retrieved_at": "2026-12-01T04:25:11.857069Z",
+      "sha256": "e541d201de442e3c81885c17eee115cdd69c70abbec6e5151fa531f699100675",
+      "file": "e541d201de442e3c81885c17eee115cdd69c70abbec6e5151fa531f699100675.json",
+      "bytes": 560062
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/AZZ576",
+      "retrieved_at": "2026-12-01T04:25:11.761290Z",
+      "sha256": "654bbdca18a42568192ee00c7e3e0a1b094e39c95aab8378ecee76b79c6b887e",
+      "file": "654bbdca18a42568192ee00c7e3e0a1b094e39c95aab8378ecee76b79c6b887e.json",
+      "bytes": 594107
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ006",
+      "retrieved_at": "2026-12-01T04:25:11.877571Z",
+      "sha256": "2a44eada2df51c8599d4766e6658650b6782c8f88be31cd2f09610440be28a5b",
+      "file": "2a44eada2df51c8599d4766e6658650b6782c8f88be31cd2f09610440be28a5b.json",
+      "bytes": 71548
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ038",
+      "retrieved_at": "2026-12-01T04:25:11.915271Z",
+      "sha256": "083aabc527eb803c2fefeb60bc8c01830b0689fea52d3466f3d7cb2a9aa72622",
+      "file": "083aabc527eb803c2fefeb60bc8c01830b0689fea52d3466f3d7cb2a9aa72622.json",
+      "bytes": 20078
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ043",
+      "retrieved_at": "2026-12-01T04:25:11.941807Z",
+      "sha256": "75be267e4c1f33b4bc63d0d611dedb6f44b825daf5b6db28e834d53dd397c26b",
+      "file": "75be267e4c1f33b4bc63d0d611dedb6f44b825daf5b6db28e834d53dd397c26b.json",
+      "bytes": 114572
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ048",
+      "retrieved_at": "2026-12-01T04:25:11.976851Z",
+      "sha256": "826381e0629e2b61beb3aedb6f836d0ca3261ae687a3ecefbd8681b6ba334b4d",
+      "file": "826381e0629e2b61beb3aedb6f836d0ca3261ae687a3ecefbd8681b6ba334b4d.json",
+      "bytes": 363881
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ050",
+      "retrieved_at": "2026-12-01T04:25:12.099463Z",
+      "sha256": "88080554679e67336c7ded24d8bff917a03c8c11d95cfd8af87b60da05659042",
+      "file": "88080554679e67336c7ded24d8bff917a03c8c11d95cfd8af87b60da05659042.json",
+      "bytes": 289717
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ055",
+      "retrieved_at": "2026-12-01T04:25:12.036438Z",
+      "sha256": "7df17007ca95b4e63b58063a92fc5389766938ac9a68fb7baf0814138c40ba34",
+      "file": "7df17007ca95b4e63b58063a92fc5389766938ac9a68fb7baf0814138c40ba34.json",
+      "bytes": 354778
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ056",
+      "retrieved_at": "2026-12-01T04:25:12.075674Z",
+      "sha256": "f94fd6b4e9e796c2e8a8403c2b26a0e8889b4769c483fb6d6f98f5b04427c07c",
+      "file": "f94fd6b4e9e796c2e8a8403c2b26a0e8889b4769c483fb6d6f98f5b04427c07c.json",
+      "bytes": 257891
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ057",
+      "retrieved_at": "2026-12-01T04:25:12.145536Z",
+      "sha256": "815d9b08837bbdc5d037faf73aa0925a0cd6f24efbe2aca39f32347a2e3a44ff",
+      "file": "815d9b08837bbdc5d037faf73aa0925a0cd6f24efbe2aca39f32347a2e3a44ff.json",
+      "bytes": 236611
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ058",
+      "retrieved_at": "2026-12-01T04:25:12.195955Z",
+      "sha256": "e4f7eaf1f672113cc6e5836a5b6fd26201ed2fa3a7dfc15eab9705a3e078ce15",
+      "file": "e4f7eaf1f672113cc6e5836a5b6fd26201ed2fa3a7dfc15eab9705a3e078ce15.json",
+      "bytes": 498457
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ060",
+      "retrieved_at": "2026-12-01T04:25:12.232410Z",
+      "sha256": "8ef98bc4aefcf5a692f4f224711a62bcf608c7c47d20014a80352284216ec46d",
+      "file": "8ef98bc4aefcf5a692f4f224711a62bcf608c7c47d20014a80352284216ec46d.json",
+      "bytes": 137598
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ061",
+      "retrieved_at": "2026-12-01T04:25:12.257272Z",
+      "sha256": "8ee4578137647e94328d03895e294dff02bcc5288bbadb240d389682952d15e9",
+      "file": "8ee4578137647e94328d03895e294dff02bcc5288bbadb240d389682952d15e9.json",
+      "bytes": 121424
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ062",
+      "retrieved_at": "2026-12-01T04:25:12.389623Z",
+      "sha256": "a8d8b5e359f2edefd4dfa79613f8a5ba7504d5db56be9502353304138f3cd412",
+      "file": "a8d8b5e359f2edefd4dfa79613f8a5ba7504d5db56be9502353304138f3cd412.json",
+      "bytes": 272244
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ065",
+      "retrieved_at": "2026-12-01T04:25:12.406345Z",
+      "sha256": "f5f76e006341358b626494ac32720e57ee773e36af6c411058812ae86716fea9",
+      "file": "f5f76e006341358b626494ac32720e57ee773e36af6c411058812ae86716fea9.json",
+      "bytes": 106106
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ087",
+      "retrieved_at": "2026-12-01T04:25:12.455204Z",
+      "sha256": "4027f960d5ceccb30ca596b39029f967045109f7e978b527cc9d05c6108e5ce8",
+      "file": "4027f960d5ceccb30ca596b39029f967045109f7e978b527cc9d05c6108e5ce8.json",
+      "bytes": 124105
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ088",
+      "retrieved_at": "2026-12-01T04:25:12.469261Z",
+      "sha256": "cc41c55eccaa18b46056da733acd4e8bac85f94ca4053037dbe99636e8b318b3",
+      "file": "cc41c55eccaa18b46056da733acd4e8bac85f94ca4053037dbe99636e8b318b3.json",
+      "bytes": 13730
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ142",
+      "retrieved_at": "2026-12-01T04:25:12.564396Z",
+      "sha256": "76734fa9966939080fd49b2390d4df55539a85dc28bfb7219539eba79cee444e",
+      "file": "76734fa9966939080fd49b2390d4df55539a85dc28bfb7219539eba79cee444e.json",
+      "bytes": 612883
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ144",
+      "retrieved_at": "2026-12-01T04:25:12.577048Z",
+      "sha256": "e541ec6be39488757396ea56af9bde9f0b2cc44467835f805c022be330f873dc",
+      "file": "e541ec6be39488757396ea56af9bde9f0b2cc44467835f805c022be330f873dc.json",
+      "bytes": 225511
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ145",
+      "retrieved_at": "2026-12-01T04:25:12.542485Z",
+      "sha256": "c509ea31086a7f70b16ce628a9af3996fa8cb43af39043a6558ed70bd8566cba",
+      "file": "c509ea31086a7f70b16ce628a9af3996fa8cb43af39043a6558ed70bd8566cba.json",
+      "bytes": 22169
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ148",
+      "retrieved_at": "2026-12-01T04:25:12.647475Z",
+      "sha256": "32d284b975678365c74b4e33023c4a74c6ee56296bb4a8447398e8ddc781c019",
+      "file": "32d284b975678365c74b4e33023c4a74c6ee56296bb4a8447398e8ddc781c019.json",
+      "bytes": 198466
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ149",
+      "retrieved_at": "2026-12-01T04:25:12.704991Z",
+      "sha256": "56ce54ba7cece3582929f273bffee2c944525fa57cdc343e7cb0f0e8f4b3e5e9",
+      "file": "56ce54ba7cece3582929f273bffee2c944525fa57cdc343e7cb0f0e8f4b3e5e9.json",
+      "bytes": 22574
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ152",
+      "retrieved_at": "2026-12-01T04:25:12.680275Z",
+      "sha256": "8e4497b0c590292b179152f2adbfb0479969589c724e9e803d4a0202297ce331",
+      "file": "8e4497b0c590292b179152f2adbfb0479969589c724e9e803d4a0202297ce331.json",
+      "bytes": 194477
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ153",
+      "retrieved_at": "2026-12-01T04:25:12.725090Z",
+      "sha256": "241d50d4f8cb5cc98a989f0e032fcdbe887f7ad1657cf18cdc235a2a0a188275",
+      "file": "241d50d4f8cb5cc98a989f0e032fcdbe887f7ad1657cf18cdc235a2a0a188275.json",
+      "bytes": 14818
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ155",
+      "retrieved_at": "2026-12-01T04:25:12.756111Z",
+      "sha256": "ed996ed4cd621f93c5bf0dda6492c955be742e9bef4fb85d2cb3a9fe09206aac",
+      "file": "ed996ed4cd621f93c5bf0dda6492c955be742e9bef4fb85d2cb3a9fe09206aac.json",
+      "bytes": 105734
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ313",
+      "retrieved_at": "2026-12-01T04:25:12.794720Z",
+      "sha256": "25d8341710c4d6bcb38f292edb9e5166cc9b2c350302eb5c66c2fd0ce5ba870d",
+      "file": "25d8341710c4d6bcb38f292edb9e5166cc9b2c350302eb5c66c2fd0ce5ba870d.json",
+      "bytes": 5981
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ314",
+      "retrieved_at": "2026-12-01T04:25:12.794942Z",
+      "sha256": "ca27bb27901c490416652106f4c07f8412a8961b287a6ad30b5c2c76fabb8097",
+      "file": "ca27bb27901c490416652106f4c07f8412a8961b287a6ad30b5c2c76fabb8097.json",
+      "bytes": 5447
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ316",
+      "retrieved_at": "2026-12-01T04:25:12.899350Z",
+      "sha256": "9c406973e9ca5dff528374b4e17e3fb135aa3f882cdcbb6acaca7cfa8e203c80",
+      "file": "9c406973e9ca5dff528374b4e17e3fb135aa3f882cdcbb6acaca7cfa8e203c80.json",
+      "bytes": 10368
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ326",
+      "retrieved_at": "2026-12-01T04:25:12.993041Z",
+      "sha256": "208840442a05e0b897d9be93684504812848e48322a2f30b350d4b6e52e63299",
+      "file": "208840442a05e0b897d9be93684504812848e48322a2f30b350d4b6e52e63299.json",
+      "bytes": 334158
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ327",
+      "retrieved_at": "2026-12-01T04:25:13.032482Z",
+      "sha256": "fae00f82f26520cad55ca861d6e0d10f0533081e11835354b084b0e3142c976c",
+      "file": "fae00f82f26520cad55ca861d6e0d10f0533081e11835354b084b0e3142c976c.json",
+      "bytes": 145961
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ328",
+      "retrieved_at": "2026-12-01T04:25:12.992750Z",
+      "sha256": "265c7680225bcf398d993f268f370b320952439507ae9aa14c84e2b3c338670b",
+      "file": "265c7680225bcf398d993f268f370b320952439507ae9aa14c84e2b3c338670b.json",
+      "bytes": 103589
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ330",
+      "retrieved_at": "2026-12-01T04:25:13.092399Z",
+      "sha256": "000afb2936efe79d306b1383eaf9edb1039673e5a37f3aea849e0bd6ed9ea148",
+      "file": "000afb2936efe79d306b1383eaf9edb1039673e5a37f3aea849e0bd6ed9ea148.json",
+      "bytes": 113260
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ331",
+      "retrieved_at": "2026-12-01T04:25:13.134569Z",
+      "sha256": "e2255b57648aab9bbaacb32a3d3555aa03605267206e32abb7329d4b5183ad9f",
+      "file": "e2255b57648aab9bbaacb32a3d3555aa03605267206e32abb7329d4b5183ad9f.json",
+      "bytes": 780484
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ332",
+      "retrieved_at": "2026-12-01T04:25:13.161335Z",
+      "sha256": "65472e939e3a7b55fb2ff5d87425b55d1eddc5d9df3c212d9025b1ca15484da0",
+      "file": "65472e939e3a7b55fb2ff5d87425b55d1eddc5d9df3c212d9025b1ca15484da0.json",
+      "bytes": 637587
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ333",
+      "retrieved_at": "2026-12-01T04:25:13.193209Z",
+      "sha256": "2ba8c742afc3fcd5d2544f206f4444ee8d7e25d308907065ba323890da54eb91",
+      "file": "2ba8c742afc3fcd5d2544f206f4444ee8d7e25d308907065ba323890da54eb91.json",
+      "bytes": 226431
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ334",
+      "retrieved_at": "2026-12-01T04:25:13.229740Z",
+      "sha256": "66027392ad3c6fc426db4be0e94f91036fb5fa186a8abf12651ac0aca9961e21",
+      "file": "66027392ad3c6fc426db4be0e94f91036fb5fa186a8abf12651ac0aca9961e21.json",
+      "bytes": 9570
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ335",
+      "retrieved_at": "2026-12-01T04:25:13.225100Z",
+      "sha256": "67a1f72038c4e0415bc1ae8babebf7b6c9e8c47e83eb51078b20d790cbdb11d4",
+      "file": "67a1f72038c4e0415bc1ae8babebf7b6c9e8c47e83eb51078b20d790cbdb11d4.json",
+      "bytes": 5295
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ336",
+      "retrieved_at": "2026-12-01T04:25:13.247423Z",
+      "sha256": "2cf26f8bdadee3b2b559ebaf893b3640c0481635fa98355accb3eedc921e2572",
+      "file": "2cf26f8bdadee3b2b559ebaf893b3640c0481635fa98355accb3eedc921e2572.json",
+      "bytes": 8790
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ337",
+      "retrieved_at": "2026-12-01T04:25:13.288061Z",
+      "sha256": "b98cebfe17c785debef445dcbc9f157fb45a58f0a914b61b32d261d2e681c532",
+      "file": "b98cebfe17c785debef445dcbc9f157fb45a58f0a914b61b32d261d2e681c532.json",
+      "bytes": 5345
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ338",
+      "retrieved_at": "2026-12-01T04:25:13.283201Z",
+      "sha256": "72137a9b17a948f51a960ae894efe06b866db0a4ac4da38c8d18ee343b1efb0f",
+      "file": "72137a9b17a948f51a960ae894efe06b866db0a4ac4da38c8d18ee343b1efb0f.json",
+      "bytes": 9451
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ339",
+      "retrieved_at": "2026-12-01T04:25:13.310028Z",
+      "sha256": "11954cb6d4542884bc8f992f6b3f5a866d8460d4248b78fef108d65f00e9dda8",
+      "file": "11954cb6d4542884bc8f992f6b3f5a866d8460d4248b78fef108d65f00e9dda8.json",
+      "bytes": 10641
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ340",
+      "retrieved_at": "2026-12-01T04:25:13.474934Z",
+      "sha256": "7ea1cbcd11784b38e6e905510c87846832222d63c1e2f301a9036f2b1b21f26c",
+      "file": "7ea1cbcd11784b38e6e905510c87846832222d63c1e2f301a9036f2b1b21f26c.json",
+      "bytes": 203604
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ341",
+      "retrieved_at": "2026-12-01T04:25:13.424330Z",
+      "sha256": "84083e4f998fc03ac9139abe3d39e1ddd7e7aff4207e01ea742c55aada0c043a",
+      "file": "84083e4f998fc03ac9139abe3d39e1ddd7e7aff4207e01ea742c55aada0c043a.json",
+      "bytes": 10922
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ342",
+      "retrieved_at": "2026-12-01T04:25:13.465225Z",
+      "sha256": "1cf4b9ac439ce470fbc7b165d672879c69de01b0c3e2c93e21a0503b7ee2cee3",
+      "file": "1cf4b9ac439ce470fbc7b165d672879c69de01b0c3e2c93e21a0503b7ee2cee3.json",
+      "bytes": 12844
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ343",
+      "retrieved_at": "2026-12-01T04:25:13.489516Z",
+      "sha256": "458f444ee4d42d4cb7de85d9f770789e805c76abd6876d8dfee278a32cfee4f2",
+      "file": "458f444ee4d42d4cb7de85d9f770789e805c76abd6876d8dfee278a32cfee4f2.json",
+      "bytes": 6107
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ344",
+      "retrieved_at": "2026-12-01T04:25:13.524430Z",
+      "sha256": "bcacd62e54e914792509fcf238b9f929d9e2b7deea62e6d06170f2ac586a6fad",
+      "file": "bcacd62e54e914792509fcf238b9f929d9e2b7deea62e6d06170f2ac586a6fad.json",
+      "bytes": 12916
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ345",
+      "retrieved_at": "2026-12-01T04:25:13.530319Z",
+      "sha256": "8d3d57eb8f02e4067f106d385eef6347b78b89004cff52d1459c678da422251c",
+      "file": "8d3d57eb8f02e4067f106d385eef6347b78b89004cff52d1459c678da422251c.json",
+      "bytes": 32470
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ346",
+      "retrieved_at": "2026-12-01T04:25:13.566829Z",
+      "sha256": "ce6e591c773a2c89b86a526de803fbfb0aab87cec1dfcb49fcd2a9b9bab60797",
+      "file": "ce6e591c773a2c89b86a526de803fbfb0aab87cec1dfcb49fcd2a9b9bab60797.json",
+      "bytes": 53268
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ347",
+      "retrieved_at": "2026-12-01T04:25:13.602762Z",
+      "sha256": "1d33549156c44256ae53da3019a26e4ecf94ebd0b2b9f8bf7e1359f19ec00b38",
+      "file": "1d33549156c44256ae53da3019a26e4ecf94ebd0b2b9f8bf7e1359f19ec00b38.json",
+      "bytes": 8420
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ348",
+      "retrieved_at": "2026-12-01T04:25:13.599140Z",
+      "sha256": "c794720c43915c9de6f602c151c631c60ed05ab1524d3d2c06c6a44221835274",
+      "file": "c794720c43915c9de6f602c151c631c60ed05ab1524d3d2c06c6a44221835274.json",
+      "bytes": 8383
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ349",
+      "retrieved_at": "2026-12-01T04:25:13.654426Z",
+      "sha256": "999a2bb47cbfaaf2df42ede4672a6b7fafc466df4c34aae20150b02dc14636b8",
+      "file": "999a2bb47cbfaaf2df42ede4672a6b7fafc466df4c34aae20150b02dc14636b8.json",
+      "bytes": 137113
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ350",
+      "retrieved_at": "2026-12-01T04:25:13.676106Z",
+      "sha256": "4067f4dd67eb565fb350bc9028bfc288c007bc134614bd4ca45f8b710f7d2de5",
+      "file": "4067f4dd67eb565fb350bc9028bfc288c007bc134614bd4ca45f8b710f7d2de5.json",
+      "bytes": 15265
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ351",
+      "retrieved_at": "2026-12-01T04:25:13.715238Z",
+      "sha256": "0c3f14049d6ca7f93d3f15b1446c4c6f550f83b515b6dcf6fe89cb3b5eb9f4cc",
+      "file": "0c3f14049d6ca7f93d3f15b1446c4c6f550f83b515b6dcf6fe89cb3b5eb9f4cc.json",
+      "bytes": 75352
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ352",
+      "retrieved_at": "2026-12-01T04:25:13.712585Z",
+      "sha256": "33e7ff01b548a9bf1814f232cff3f865749414dbb8592cbfb9511fb9864422e9",
+      "file": "33e7ff01b548a9bf1814f232cff3f865749414dbb8592cbfb9511fb9864422e9.json",
+      "bytes": 4715
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ353",
+      "retrieved_at": "2026-12-01T04:25:13.736666Z",
+      "sha256": "b5710797fd0bc17559ec52292b12e42b0acf2b81916d7dcc9153acc0bc38423c",
+      "file": "b5710797fd0bc17559ec52292b12e42b0acf2b81916d7dcc9153acc0bc38423c.json",
+      "bytes": 20919
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ354",
+      "retrieved_at": "2026-12-01T04:25:13.843207Z",
+      "sha256": "25955954725e04a9e469389086a9a54e6c0f2d87ec3f410d1640d68deeb9bd81",
+      "file": "25955954725e04a9e469389086a9a54e6c0f2d87ec3f410d1640d68deeb9bd81.json",
+      "bytes": 70667
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ355",
+      "retrieved_at": "2026-12-01T04:25:13.816567Z",
+      "sha256": "04ca8e4163d64e4544dcacce225baef7a587f5923734e571f290499e7a06a20a",
+      "file": "04ca8e4163d64e4544dcacce225baef7a587f5923734e571f290499e7a06a20a.json",
+      "bytes": 3267
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ356",
+      "retrieved_at": "2026-12-01T04:25:13.790912Z",
+      "sha256": "b5079f0c9ed89a06f9f1a8e551250d9e89fd7b6ee6830c4a5a2e897bbb5a2c15",
+      "file": "b5079f0c9ed89a06f9f1a8e551250d9e89fd7b6ee6830c4a5a2e897bbb5a2c15.json",
+      "bytes": 4835
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ357",
+      "retrieved_at": "2026-12-01T04:25:13.850996Z",
+      "sha256": "4c3c4b3e9528f3e3f9231c605a01edb70fa69f7f83270068f2b994c154682319",
+      "file": "4c3c4b3e9528f3e3f9231c605a01edb70fa69f7f83270068f2b994c154682319.json",
+      "bytes": 2149
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ358",
+      "retrieved_at": "2026-12-01T04:25:13.949803Z",
+      "sha256": "79f29fc490554b1300f7526fe1e4e84f2613e312ffcd188f1cca38d2450aa1d3",
+      "file": "79f29fc490554b1300f7526fe1e4e84f2613e312ffcd188f1cca38d2450aa1d3.json",
+      "bytes": 8648
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ362",
+      "retrieved_at": "2026-12-01T04:25:14.059128Z",
+      "sha256": "575bcf631aa0436f8752fdcdfd4392d2b527f26230cb3779ef86c0cd30701e30",
+      "file": "575bcf631aa0436f8752fdcdfd4392d2b527f26230cb3779ef86c0cd30701e30.json",
+      "bytes": 23828
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ366",
+      "retrieved_at": "2026-12-01T04:25:14.022562Z",
+      "sha256": "242d93d17c3897d5ebfa609d88b52b5dcc6903e5409a25ae14e43448b19d29d8",
+      "file": "242d93d17c3897d5ebfa609d88b52b5dcc6903e5409a25ae14e43448b19d29d8.json",
+      "bytes": 49918
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ367",
+      "retrieved_at": "2026-12-01T04:25:14.012218Z",
+      "sha256": "04ed15648b57067753956961cdd1be1f091014c60affd21f99f272529a567409",
+      "file": "04ed15648b57067753956961cdd1be1f091014c60affd21f99f272529a567409.json",
+      "bytes": 1994
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ368",
+      "retrieved_at": "2026-12-01T04:25:14.075846Z",
+      "sha256": "d6f2bffebf09774f0f24ffad6e908017b1c91d1d7cde09a1e417ff3da94ad145",
+      "file": "d6f2bffebf09774f0f24ffad6e908017b1c91d1d7cde09a1e417ff3da94ad145.json",
+      "bytes": 9319
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ369",
+      "retrieved_at": "2026-12-01T04:25:14.080273Z",
+      "sha256": "908edd42e102f55c3a5d1b42111e1580cdff4426a05043888dbe3800b0c485ec",
+      "file": "908edd42e102f55c3a5d1b42111e1580cdff4426a05043888dbe3800b0c485ec.json",
+      "bytes": 5921
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ370",
+      "retrieved_at": "2026-12-01T04:25:14.121534Z",
+      "sha256": "0d72015e28864741b7acb2d271fc66126ee26b3aac34cbf736949a892139cd98",
+      "file": "0d72015e28864741b7acb2d271fc66126ee26b3aac34cbf736949a892139cd98.json",
+      "bytes": 6011
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ371",
+      "retrieved_at": "2026-12-01T04:25:14.165053Z",
+      "sha256": "125c1c901d6e7a7fa1188acf5280f15f32f303cf928793c32fc1a4205811d204",
+      "file": "125c1c901d6e7a7fa1188acf5280f15f32f303cf928793c32fc1a4205811d204.json",
+      "bytes": 2898
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ372",
+      "retrieved_at": "2026-12-01T04:25:14.136382Z",
+      "sha256": "267571dfec7b8e3eda2d74f53e636a12f42f50899afa523554677dff7a8f0efb",
+      "file": "267571dfec7b8e3eda2d74f53e636a12f42f50899afa523554677dff7a8f0efb.json",
+      "bytes": 5795
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ373",
+      "retrieved_at": "2026-12-01T04:25:14.184536Z",
+      "sha256": "29710e97821cb57fc851197564de587d626b7a43d47af389fc6c9f495aad1b3d",
+      "file": "29710e97821cb57fc851197564de587d626b7a43d47af389fc6c9f495aad1b3d.json",
+      "bytes": 5493
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ374",
+      "retrieved_at": "2026-12-01T04:25:14.208672Z",
+      "sha256": "66ce529308f8a9c6da1bbd2bf98d669182c4864e4ac6709d180b085506d29f1f",
+      "file": "66ce529308f8a9c6da1bbd2bf98d669182c4864e4ac6709d180b085506d29f1f.json",
+      "bytes": 5697
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ375",
+      "retrieved_at": "2026-12-01T04:25:14.231770Z",
+      "sha256": "9b7836be2297630a0977118317126fb737a19e0013ce3253b2a19f0a8bedf65d",
+      "file": "9b7836be2297630a0977118317126fb737a19e0013ce3253b2a19f0a8bedf65d.json",
+      "bytes": 7873
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ376",
+      "retrieved_at": "2026-12-01T04:25:14.312691Z",
+      "sha256": "e9817149e191af305764456386a2598da1dbb38ccdfcee9b1cbd2c18893d5231",
+      "file": "e9817149e191af305764456386a2598da1dbb38ccdfcee9b1cbd2c18893d5231.json",
+      "bytes": 6385
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ377",
+      "retrieved_at": "2026-12-01T04:25:14.289936Z",
+      "sha256": "000e617be90382359fb36ee12e0b2cbe9d0e54bfdbc0ab64f30e1c65b29c79a4",
+      "file": "000e617be90382359fb36ee12e0b2cbe9d0e54bfdbc0ab64f30e1c65b29c79a4.json",
+      "bytes": 4395
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ378",
+      "retrieved_at": "2026-12-01T04:25:14.284970Z",
+      "sha256": "67dd575801549123cab2b6c07cbadf37c610a2308afca17eba270b08d9f43fde",
+      "file": "67dd575801549123cab2b6c07cbadf37c610a2308afca17eba270b08d9f43fde.json",
+      "bytes": 5583
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ379",
+      "retrieved_at": "2026-12-01T04:25:14.351744Z",
+      "sha256": "c42c0779c455c58a4dc137af96cc6297ac0a8d46fcdbdf5b91c6e444e9b4cb34",
+      "file": "c42c0779c455c58a4dc137af96cc6297ac0a8d46fcdbdf5b91c6e444e9b4cb34.json",
+      "bytes": 10902
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ380",
+      "retrieved_at": "2026-12-01T04:25:14.357822Z",
+      "sha256": "8c2a2af554052b2d05f5f966d48fb84702698a5a214506a30cd19faacc159ab7",
+      "file": "8c2a2af554052b2d05f5f966d48fb84702698a5a214506a30cd19faacc159ab7.json",
+      "bytes": 5694
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ381",
+      "retrieved_at": "2026-12-01T04:25:14.362983Z",
+      "sha256": "a58a10231fe035ec3f518b6db4fea8436c88297eb2012ef29784d054fe82b057",
+      "file": "a58a10231fe035ec3f518b6db4fea8436c88297eb2012ef29784d054fe82b057.json",
+      "bytes": 2606
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ382",
+      "retrieved_at": "2026-12-01T04:25:14.511089Z",
+      "sha256": "7a625a93fc261d28fd9db72b11f8616baf854ba7e95faa1b5fa9f59a4a38aca3",
+      "file": "7a625a93fc261d28fd9db72b11f8616baf854ba7e95faa1b5fa9f59a4a38aca3.json",
+      "bytes": 3306
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ383",
+      "retrieved_at": "2026-12-01T04:25:14.498179Z",
+      "sha256": "b0ab47790b099705951196e3a22e4c5566e51f9c7b8948079e71fae762609a37",
+      "file": "b0ab47790b099705951196e3a22e4c5566e51f9c7b8948079e71fae762609a37.json",
+      "bytes": 5983
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ505",
+      "retrieved_at": "2026-12-01T04:25:14.604529Z",
+      "sha256": "56e25072baaf69ce5f63ae64f39e157ed7a7a6f0f54d5e95a9184a280eb84feb",
+      "file": "56e25072baaf69ce5f63ae64f39e157ed7a7a6f0f54d5e95a9184a280eb84feb.json",
+      "bytes": 361288
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ509",
+      "retrieved_at": "2026-12-01T04:25:14.698629Z",
+      "sha256": "6cac97b5eb94391e7820a202e1ad5d26149d98e6c8e4df9eb1b981e41545e66b",
+      "file": "6cac97b5eb94391e7820a202e1ad5d26149d98e6c8e4df9eb1b981e41545e66b.json",
+      "bytes": 89805
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ519",
+      "retrieved_at": "2026-12-01T04:25:14.626646Z",
+      "sha256": "6b6cd800e86425006bd5915d95e9b6b46d0ac36a6af866d3fe49c4d083f9117d",
+      "file": "6b6cd800e86425006bd5915d95e9b6b46d0ac36a6af866d3fe49c4d083f9117d.json",
+      "bytes": 75382
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ521",
+      "retrieved_at": "2026-12-01T04:25:14.686197Z",
+      "sha256": "f521919f24c8144fa452ecf7c0deef0d66e957342374e4614ec84cdc836a9d69",
+      "file": "f521919f24c8144fa452ecf7c0deef0d66e957342374e4614ec84cdc836a9d69.json",
+      "bytes": 8416
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ522",
+      "retrieved_at": "2026-12-01T04:25:14.733928Z",
+      "sha256": "d74ac4ff3208fd9bec4e8bb1b49599a2650bf44570d9652cfdec4e7e5e27e992",
+      "file": "d74ac4ff3208fd9bec4e8bb1b49599a2650bf44570d9652cfdec4e7e5e27e992.json",
+      "bytes": 15437
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ523",
+      "retrieved_at": "2026-12-01T04:25:14.744946Z",
+      "sha256": "3df1dd1fd1e9fc4b9161b2e19e08fe1c035e572ded8aa5f79727f90c40a2b8f9",
+      "file": "3df1dd1fd1e9fc4b9161b2e19e08fe1c035e572ded8aa5f79727f90c40a2b8f9.json",
+      "bytes": 13788
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ524",
+      "retrieved_at": "2026-12-01T04:25:14.769377Z",
+      "sha256": "205cd6660f582b4d0ab4ca57b86e75c70487937bafcc89970fdcc53e48ffaaff",
+      "file": "205cd6660f582b4d0ab4ca57b86e75c70487937bafcc89970fdcc53e48ffaaff.json",
+      "bytes": 14530
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ525",
+      "retrieved_at": "2026-12-01T04:25:14.784688Z",
+      "sha256": "0949c16bcebff0615c38c58d6d2bdfa7f0c06d01b43e482526a9d96361201035",
+      "file": "0949c16bcebff0615c38c58d6d2bdfa7f0c06d01b43e482526a9d96361201035.json",
+      "bytes": 10436
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ526",
+      "retrieved_at": "2026-12-01T04:25:14.865002Z",
+      "sha256": "c6c3472192524f2187ded7eaa9c54e7524bde4d0e2c762e14ff078f452bfe72c",
+      "file": "c6c3472192524f2187ded7eaa9c54e7524bde4d0e2c762e14ff078f452bfe72c.json",
+      "bytes": 7450
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ527",
+      "retrieved_at": "2026-12-01T04:25:14.841340Z",
+      "sha256": "b8620d958d66e5797847c976ca6b96749f725e143bf78ce6f896ce45e8740d5c",
+      "file": "b8620d958d66e5797847c976ca6b96749f725e143bf78ce6f896ce45e8740d5c.json",
+      "bytes": 29567
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ529",
+      "retrieved_at": "2026-12-01T04:25:14.848634Z",
+      "sha256": "e5525a89b9bacb3bbd16f28d21a041e9c2e1504089e4fbff94e5ae8917e0d5d7",
+      "file": "e5525a89b9bacb3bbd16f28d21a041e9c2e1504089e4fbff94e5ae8917e0d5d7.json",
+      "bytes": 36752
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ530",
+      "retrieved_at": "2026-12-01T04:25:15.059308Z",
+      "sha256": "9cb110cc6583eaa70d1b5ff5ea7824052bafd4e9c28447d676b21afb0bb2da92",
+      "file": "9cb110cc6583eaa70d1b5ff5ea7824052bafd4e9c28447d676b21afb0bb2da92.json",
+      "bytes": 277400
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ548",
+      "retrieved_at": "2026-12-01T04:25:15.000715Z",
+      "sha256": "1e0e920061b391442deac60b88031ee735463f4f4c0ea1e675652d1a9e16d621",
+      "file": "1e0e920061b391442deac60b88031ee735463f4f4c0ea1e675652d1a9e16d621.json",
+      "bytes": 10010
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ549",
+      "retrieved_at": "2026-12-01T04:25:15.029379Z",
+      "sha256": "6211120879094351b002a6b1138cf1b034bb3077a9686c8ff009b863879b3ba2",
+      "file": "6211120879094351b002a6b1138cf1b034bb3077a9686c8ff009b863879b3ba2.json",
+      "bytes": 142984
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ550",
+      "retrieved_at": "2026-12-01T04:25:15.118659Z",
+      "sha256": "1edba56d76a1ff9d062dedb102035f3260c76cc089a0da34557e81785508192a",
+      "file": "1edba56d76a1ff9d062dedb102035f3260c76cc089a0da34557e81785508192a.json",
+      "bytes": 169757
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ552",
+      "retrieved_at": "2026-12-01T04:25:15.118524Z",
+      "sha256": "c3f8e842911679ea852aa255c962c62945f48af0ee67cb6e5248e1325feee4b5",
+      "file": "c3f8e842911679ea852aa255c962c62945f48af0ee67cb6e5248e1325feee4b5.json",
+      "bytes": 88979
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ554",
+      "retrieved_at": "2026-12-01T04:25:15.162833Z",
+      "sha256": "51c522c7ec607783673a2e4d32f07582aa5f9f8161cc047fd97fee2c3c355f7b",
+      "file": "51c522c7ec607783673a2e4d32f07582aa5f9f8161cc047fd97fee2c3c355f7b.json",
+      "bytes": 108944
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ569",
+      "retrieved_at": "2026-12-01T04:25:15.278257Z",
+      "sha256": "7cb2a0f88beb654b21d38324e135c44175ae48a3a8f897f7b3103a1bbf1e7fd1",
+      "file": "7cb2a0f88beb654b21d38324e135c44175ae48a3a8f897f7b3103a1bbf1e7fd1.json",
+      "bytes": 78485
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/CAZ581",
+      "retrieved_at": "2026-12-01T04:25:15.180578Z",
+      "sha256": "8157de86bd3400b67f00cb3966b434836868a2646a84ffda3f3c21c65f44dbc7",
+      "file": "8157de86bd3400b67f00cb3966b434836868a2646a84ffda3f3c21c65f44dbc7.json",
+      "bytes": 5248
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ016",
+      "retrieved_at": "2026-12-01T04:25:15.272438Z",
+      "sha256": "650112a7966826df3ef1c5ff1c916bd322087ae495feed281b74aaf8288a7276",
+      "file": "650112a7966826df3ef1c5ff1c916bd322087ae495feed281b74aaf8288a7276.json",
+      "bytes": 6372
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ018",
+      "retrieved_at": "2026-12-01T04:25:15.259716Z",
+      "sha256": "1c3b9c911b6a09895de0eafbca3a5abcb7c23a9b85d9871e95fb99563651ebe5",
+      "file": "1c3b9c911b6a09895de0eafbca3a5abcb7c23a9b85d9871e95fb99563651ebe5.json",
+      "bytes": 3558
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ019",
+      "retrieved_at": "2026-12-01T04:25:15.321647Z",
+      "sha256": "2dca7b391379b1c7fc77dca3794ad3585a39bb418473a15ad752a9e04ab33e20",
+      "file": "2dca7b391379b1c7fc77dca3794ad3585a39bb418473a15ad752a9e04ab33e20.json",
+      "bytes": 4129
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ020",
+      "retrieved_at": "2026-12-01T04:25:15.339617Z",
+      "sha256": "4c81b4f9c2715ce4ef90c75f58fe14c202da30ef94bb5f040b2c19e7789a48df",
+      "file": "4c81b4f9c2715ce4ef90c75f58fe14c202da30ef94bb5f040b2c19e7789a48df.json",
+      "bytes": 3919
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ022",
+      "retrieved_at": "2026-12-01T04:25:15.333447Z",
+      "sha256": "f5540cd78302a5f5d59492b7aebcd685a05e6e22db225d3de92e7b621df2762b",
+      "file": "f5540cd78302a5f5d59492b7aebcd685a05e6e22db225d3de92e7b621df2762b.json",
+      "bytes": 4368
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ025",
+      "retrieved_at": "2026-12-01T04:25:15.555680Z",
+      "sha256": "7c00adc78555bef77c6dd491b99d08851ea3193f4695e12ba4d8f053b5f2fc53",
+      "file": "7c00adc78555bef77c6dd491b99d08851ea3193f4695e12ba4d8f053b5f2fc53.json",
+      "bytes": 26801
+    },
+    {
+      "url": "https://api.weather.gov/zones/forecast/NVZ026",
+      "retrieved_at": "2026-12-01T04:25:15.413480Z",
+      "sha256": "b80aa56238ccf8aefcd9b0b5540775a72c21becc704f0807e81e097921ebcc38",
+      "file": "b80aa56238ccf8aefcd9b0b5540775a72c21becc704f0807e81e097921ebcc38.json",
+      "bytes": 25207
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0/query?f=json&where=State%3D%27CA%27+AND+County%3D%27SAN+DIEGO%27&outFields=%2A&outSR=4326&orderByFields=ObjectId+ASC&resultOffset=0&resultRecordCount=2000",
+      "retrieved_at": "2026-12-01T04:25:09.822852Z",
+      "sha256": "878569f1a7c4a3cc89b4440f4e762f54d2e852f0518d33db35d452134ccb67d9",
+      "file": "878569f1a7c4a3cc89b4440f4e762f54d2e852f0518d33db35d452134ccb67d9.json",
+      "bytes": 414161
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0/query?f=json&where=State%3D%27CA%27+AND+County%3D%27SAN+DIEGO%27&outFields=%2A&outSR=4326&orderByFields=ObjectId+ASC&resultOffset=1000&resultRecordCount=2000",
+      "retrieved_at": "2026-12-01T04:25:10.131908Z",
+      "sha256": "e5a8a1823fa53c41c3602dc2eda1fe7452da98303f3a03bbeac51c081fefc72e",
+      "file": "e5a8a1823fa53c41c3602dc2eda1fe7452da98303f3a03bbeac51c081fefc72e.json",
+      "bytes": 421367
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0/query?f=json&where=State%3D%27CA%27+AND+County%3D%27SAN+DIEGO%27&outFields=%2A&outSR=4326&orderByFields=ObjectId+ASC&resultOffset=2000&resultRecordCount=2000",
+      "retrieved_at": "2026-12-01T04:25:10.543289Z",
+      "sha256": "88d83ab86c2adc5e31461556523c0b0e755a184606d0538e4750e613a7e57993",
+      "file": "88d83ab86c2adc5e31461556523c0b0e755a184606d0538e4750e613a7e57993.json",
+      "bytes": 122811
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0/query?f=json&where=State%3D%27CA%27+AND+County%3D%27SAN+DIEGO%27&returnCountOnly=true",
+      "retrieved_at": "2026-12-01T04:25:09.496036Z",
+      "sha256": "248041d8a10dc516ce61e8c8ef4d4bccd76a57c9ab09a517829a9964b86eb968",
+      "file": "248041d8a10dc516ce61e8c8ef4d4bccd76a57c9ab09a517829a9964b86eb968.json",
+      "bytes": 14
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0/query?f=json&where=State%3D%27CA%27+AND+County%3D%27SAN+DIEGO%27&returnCountOnly=true",
+      "retrieved_at": "2026-12-01T04:25:10.689316Z",
+      "sha256": "248041d8a10dc516ce61e8c8ef4d4bccd76a57c9ab09a517829a9964b86eb968",
+      "file": "248041d8a10dc516ce61e8c8ef4d4bccd76a57c9ab09a517829a9964b86eb968.json",
+      "bytes": 14
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0?f=json",
+      "retrieved_at": "2026-12-01T04:25:09.348457Z",
+      "sha256": "3c34eb65a104548a7d219313786e1f944bb44ce0370e2f4d5cc8849b466964b2",
+      "file": "3c34eb65a104548a7d219313786e1f944bb44ce0370e2f4d5cc8849b466964b2.json",
+      "bytes": 12744
+    },
+    {
+      "url": "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0?f=json",
+      "retrieved_at": "2026-12-01T04:25:10.618603Z",
+      "sha256": "3c34eb65a104548a7d219313786e1f944bb44ce0370e2f4d5cc8849b466964b2",
+      "file": "3c34eb65a104548a7d219313786e1f944bb44ce0370e2f4d5cc8849b466964b2.json",
+      "bytes": 12744
+    }
+  ]
+}

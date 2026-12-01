@@ -1,0 +1,30 @@
+name: Lifeline Ledger
+on:
+  push:
+    paths: ['004-lifeline-ledger/**', '.github/workflows/lifeline-ledger.yml']
+  pull_request:
+    paths: ['004-lifeline-ledger/**', '.github/workflows/lifeline-ledger.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    defaults:
+      run:
+        working-directory: 004-lifeline-ledger
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pytest -q
+      - name: Offline demo and exact replay
+        run: |
+          python -m lifeline demo
+          python -m lifeline demo
+      - run: node --check web/app.js
